@@ -4337,6 +4337,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_alcst_60000307.png"
     },
     {
+     "abbr": "alfr",
+     "name": "Alfred State Pioneers",
+     "short": "Alfred State Pioneers",
+     "color": "#13517d",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
+    },
+    {
      "abbr": "allen",
      "name": "Allen Yellow Jackets",
      "short": "Allen Yellow Jackets",
@@ -6508,6 +6519,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_jaxst_60000238.png"
     },
     {
+     "abbr": "jcsg",
+     "name": "Johnson C. Smith Golden Bulls",
+     "short": "Johnson C. Smith Golden Bulls",
+     "color": "#e0ba24",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
+    },
+    {
      "abbr": "jmad",
      "name": "James Madison Dukes",
      "short": "James Madison",
@@ -6548,6 +6570,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Kansas Jayhawks-a38381fa91.png"
+    },
+    {
+     "abbr": "kanch",
+     "name": "Kansas Christian Falcons",
+     "short": "Kansas Christian Falcons",
+     "color": "#2b4a91",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
     },
     {
      "abbr": "kanst",
@@ -8188,6 +8221,16 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_pennst_60000101.png"
     },
     {
+     "abbr": "pens",
+     "name": "Pensacola Christian College Eagles",
+     "short": "Pensacola Christian College Eagles",
+     "color": "#186faa",
+     "logo": "/teams/cbb/pens",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Pensacola Christian College Eagles-69a28d119a.png"
+    },
+    {
      "abbr": "pepp",
      "name": "Pepperdine Waves",
      "short": "Pepperdine",
@@ -8471,6 +8514,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Regent Royals-4289dc0068.png"
+    },
+    {
+     "abbr": "rhode",
+     "name": "Rhodes College Lynx",
+     "short": "Rhodes College Lynx",
+     "color": "#bb2532",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
     },
     {
      "abbr": "ri",
