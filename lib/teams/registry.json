@@ -7251,6 +7251,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_merri_60000817.png"
     },
     {
+     "abbr": "mevers",
+     "name": "Medgar Evers Cougars",
+     "short": "Medgar Evers Cougars",
+     "color": "#e1b42d",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
+    },
+    {
      "abbr": "mhst",
      "name": "Morehead State Eagles",
      "short": "Morehead St",
@@ -7390,6 +7401,17 @@
      "name": "Mitchell College Mariners",
      "short": "Mitchell College Mariners",
      "color": "#99aba0",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
+    },
+    {
+     "abbr": "mmm",
+     "name": "Maine Maritime Mariners",
+     "short": "Maine Maritime Mariners",
+     "color": "#1a66b7",
      "logo": null,
      "dark": false,
      "source": null,
@@ -8201,6 +8223,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Paine Lions-49873e1fd1.png"
     },
     {
+     "abbr": "peace",
+     "name": "William Peace Pacers",
+     "short": "William Peace Pacers",
+     "color": "#107050",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: logo on an opaque background"
+    },
+    {
      "abbr": "penn",
      "name": "Penn Quakers",
      "short": "Penn Quakers",
@@ -8368,8 +8401,8 @@
     },
     {
      "abbr": "psbeh",
-     "name": "Penn State-Behrend Lions",
-     "short": "Penn State-Behrend Lions",
+     "name": "Penn State-Behrend Nittany Lions",
+     "short": "Penn State-Behrend Nittany Lions",
      "color": "#16479c",
      "logo": null,
      "dark": false,
