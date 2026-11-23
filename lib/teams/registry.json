@@ -10061,6 +10061,16 @@
      "note": "background keyed out"
     },
     {
+     "abbr": "welc",
+     "name": "Welch Flames",
+     "short": "Welch Flames",
+     "color": "#e85ce8",
+     "logo": "/teams/cbb/welc",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Welch Flames-cfbeb57a8f.png"
+    },
+    {
      "abbr": "wichst",
      "name": "Wichita State Shockers",
      "short": "Wichita St",
@@ -10273,6 +10283,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/York (NE) Panthers-264ce4f24d.png"
+    },
+    {
+     "abbr": "yorkny",
+     "name": "York College (NY) Cardinals",
+     "short": "York College (NY) Cardinals",
+     "color": "#d62b1f",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
     }
    ]
   },
