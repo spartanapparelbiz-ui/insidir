@@ -5803,6 +5803,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_evans_60000203.png"
     },
     {
+     "abbr": "ever",
+     "name": "Evergreen State Geoducks",
+     "short": "Evergreen State Geoducks",
+     "color": "#107045",
+     "logo": "/teams/cbb/ever",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Evergreen State Geoducks-31872770a6.jpg",
+     "note": "background keyed out"
+    },
+    {
      "abbr": "ewash",
      "name": "Eastern Washington Eagles",
      "short": "E Washington",
@@ -8997,6 +9008,16 @@
      "note": "polymarket: source 225×225, under 400px"
     },
     {
+     "abbr": "stamb",
+     "name": "St. Ambrose Fighting Bees",
+     "short": "St. Ambrose Fighting Bees",
+     "color": "#135086",
+     "logo": "/teams/cbb/stamb",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/St. Ambrose Fighting Bees-a2fbaee16c.png"
+    },
+    {
      "abbr": "stan",
      "name": "Stanford Cardinal",
      "short": "Stanford",
@@ -9149,6 +9170,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_stpete_60000169.png"
     },
     {
+     "abbr": "suny",
+     "name": "SUNY-Canton Roos",
+     "short": "SUNY-Canton Roos",
+     "color": "#ceb278",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 224×224, under 400px"
+    },
+    {
      "abbr": "sunyow",
      "name": "SUNY-Old Westbury Panthers",
      "short": "SUNY-Old Westbury Panthers",
@@ -9221,6 +9253,17 @@
      "source": null,
      "sourceUrl": null,
      "note": "polymarket: source 223×226, under 400px"
+    },
+    {
+     "abbr": "sx",
+     "name": "Saint Xavier Cougars",
+     "short": "Saint Xavier Cougars",
+     "color": "#a1173e",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: logo on an opaque background"
     },
     {
      "abbr": "syra",
@@ -9657,6 +9700,17 @@
      "dark": true,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_unlv_60000218.png"
+    },
+    {
+     "abbr": "untd",
+     "name": "North Texas-Dallas Trailblazers",
+     "short": "North Texas-Dallas Trailblazers",
+     "color": "#e4d33f",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 300×300, under 400px"
     },
     {
      "abbr": "usc",
