@@ -4552,6 +4552,16 @@
      "note": "polymarket: source 200×200, under 400px"
     },
     {
+     "abbr": "barr",
+     "name": "Barry Buccaneers",
+     "short": "Barry Buccaneers",
+     "color": "#b31926",
+     "logo": "/teams/cbb/barr",
+     "dark": true,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Barry Buccaneers-bd806c721c.png"
+    },
+    {
      "abbr": "bayl",
      "name": "Baylor Bears",
      "short": "Baylor",
@@ -5098,7 +5108,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 11 teams"
+     "note": "placeholder image shared by 12 teams"
     },
     {
      "abbr": "chim",
@@ -5109,7 +5119,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 11 teams"
+     "note": "placeholder image shared by 12 teams"
     },
     {
      "abbr": "chist",
@@ -5326,6 +5336,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_coppst_60000200.png"
+    },
+    {
+     "abbr": "cor",
+     "name": "Cornerstone Golden Eagles",
+     "short": "Cornerstone Golden Eagles",
+     "color": "#154c96",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 600×374, under 400px"
     },
     {
      "abbr": "corn",
@@ -5759,7 +5780,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 11 teams"
+     "note": "placeholder image shared by 12 teams"
     },
     {
      "abbr": "ersff",
@@ -6231,6 +6252,26 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_hawaii_60000115.png"
+    },
+    {
+     "abbr": "hdsm",
+     "name": "Hardin-Simmons Cowboys",
+     "short": "Hardin-Simmons Cowboys",
+     "color": "#dfbf20",
+     "logo": "/teams/cbb/hdsm",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_hdsm_60000354.png"
+    },
+    {
+     "abbr": "hhilo",
+     "name": "Hawaii Hilo Vulcans",
+     "short": "Hawaii Hilo Vulcans",
+     "color": "#e1392d",
+     "logo": "/teams/cbb/hhilo",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Hawaii Hilo Vulcans-c4f03e1258.png"
     },
     {
      "abbr": "hiram",
@@ -7405,7 +7446,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 11 teams"
+     "note": "placeholder image shared by 12 teams"
     },
     {
      "abbr": "mitch",
@@ -7815,7 +7856,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 11 teams"
+     "note": "placeholder image shared by 12 teams"
     },
     {
      "abbr": "neast",
@@ -8112,6 +8153,16 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_oak_60000149.png"
     },
     {
+     "abbr": "oaka",
+     "name": "Oakwood Ambassadors",
+     "short": "Oakwood Ambassadors",
+     "color": "#e4b944",
+     "logo": "/teams/cbb/oaka",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Oakwood Ambassadors-ba751bd316.png"
+    },
+    {
      "abbr": "ohio",
      "name": "Ohio Bobcats",
      "short": "Ohio",
@@ -8221,7 +8272,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 11 teams"
+     "note": "placeholder image shared by 12 teams"
     },
     {
      "abbr": "pain",
@@ -8579,6 +8630,17 @@
      "dark": true,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_ri_60000050.png"
+    },
+    {
+     "abbr": "ric",
+     "name": "Rhode Island College Anchormen",
+     "short": "Rhode Island College Anchormen",
+     "color": "#164b99",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "placeholder image shared by 12 teams"
     },
     {
      "abbr": "rice",
@@ -8963,7 +9025,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 11 teams"
+     "note": "placeholder image shared by 12 teams"
     },
     {
      "abbr": "soumis",
@@ -9036,7 +9098,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 11 teams"
+     "note": "placeholder image shared by 12 teams"
     },
     {
      "abbr": "stbon",
@@ -9569,7 +9631,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 11 teams"
+     "note": "placeholder image shared by 12 teams"
     },
     {
      "abbr": "uccs",
@@ -9966,7 +10028,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 11 teams"
+     "note": "placeholder image shared by 12 teams"
     },
     {
      "abbr": "wag",
@@ -10196,6 +10258,16 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_wm_60000125.png"
     },
     {
+     "abbr": "wma",
+     "name": "Wheaton College (MA) Lyons",
+     "short": "Wheaton College (MA) Lyons",
+     "color": "#7d8fc7",
+     "logo": "/teams/cbb/wma",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Wheaton College (MA) Lyons-2b26fac79c.png"
+    },
+    {
      "abbr": "wmich",
      "name": "Western Michigan Broncos",
      "short": "W Michigan",
@@ -10286,7 +10358,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 11 teams"
+     "note": "placeholder image shared by 12 teams"
     },
     {
      "abbr": "wyom",
