@@ -4582,6 +4582,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_bcook_60000192.png"
     },
     {
+     "abbr": "bcrr",
+     "name": "Bluefield College Ramblin' Rams",
+     "short": "Bluefield College Ramblin' Rams",
+     "color": "#25489f",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 300×300, under 400px"
+    },
+    {
      "abbr": "bcu",
      "name": "Briar Cliff Chargers",
      "short": "Briar Cliff Chargers",
@@ -7877,6 +7888,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_nebr_60000099.png"
+    },
+    {
+     "abbr": "nelaz",
+     "name": "Nelson (AZ) Warriors",
+     "short": "Nelson (AZ) Warriors",
+     "color": "#c89e7c",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 366×401, under 400px"
     },
     {
      "abbr": "neom",
