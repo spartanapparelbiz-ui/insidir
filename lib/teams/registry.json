@@ -5119,7 +5119,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 12 teams"
+     "note": "placeholder image shared by 13 teams"
     },
     {
      "abbr": "chim",
@@ -5130,7 +5130,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 12 teams"
+     "note": "placeholder image shared by 13 teams"
     },
     {
      "abbr": "chist",
@@ -5464,6 +5464,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_csunr_60000121.png"
     },
     {
+     "abbr": "cumber",
+     "name": "Cumberland Phoenix",
+     "short": "Cumberland Phoenix",
+     "color": "#164b99",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "placeholder image shared by 13 teams"
+    },
+    {
      "abbr": "dalchr",
      "name": "Dallas Christian Crusaders",
      "short": "Dallas Christian Crusaders",
@@ -5791,7 +5802,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 12 teams"
+     "note": "placeholder image shared by 13 teams"
     },
     {
      "abbr": "ersff",
@@ -7457,7 +7468,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 12 teams"
+     "note": "placeholder image shared by 13 teams"
     },
     {
      "abbr": "mitch",
@@ -7867,7 +7878,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 12 teams"
+     "note": "placeholder image shared by 13 teams"
     },
     {
      "abbr": "neast",
@@ -8294,7 +8305,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 12 teams"
+     "note": "placeholder image shared by 13 teams"
     },
     {
      "abbr": "pain",
@@ -8662,7 +8673,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 12 teams"
+     "note": "placeholder image shared by 13 teams"
     },
     {
      "abbr": "rice",
@@ -9047,7 +9058,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 12 teams"
+     "note": "placeholder image shared by 13 teams"
     },
     {
      "abbr": "soumis",
@@ -9120,7 +9131,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 12 teams"
+     "note": "placeholder image shared by 13 teams"
     },
     {
      "abbr": "stbon",
@@ -9653,7 +9664,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 12 teams"
+     "note": "placeholder image shared by 13 teams"
     },
     {
      "abbr": "uccs",
@@ -10050,7 +10061,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 12 teams"
+     "note": "placeholder image shared by 13 teams"
     },
     {
      "abbr": "wag",
@@ -10380,7 +10391,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 12 teams"
+     "note": "placeholder image shared by 13 teams"
     },
     {
      "abbr": "wyom",
@@ -14710,8 +14721,8 @@
     {
      "abbr": "ucr",
      "name": "Universitatea Craiova CS",
-     "short": "Universitatea Craiova CS",
-     "color": "#6facd5",
+     "short": "Craiova",
+     "color": "#000000",
      "logo": "/teams/ucl/ucr",
      "dark": false,
      "source": "polymarket",
