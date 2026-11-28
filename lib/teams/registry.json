@@ -6205,6 +6205,16 @@
      "note": "polymarket: logo on an opaque background"
     },
     {
+     "abbr": "grgf",
+     "name": "George Fox Bruins",
+     "short": "George Fox Bruins",
+     "color": "#174ca1",
+     "logo": "/teams/cbb/grgf",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/George Fox Bruins-425ffeb94f.png"
+    },
+    {
      "abbr": "grmbst",
      "name": "Grambling State Tigers",
      "short": "Grambling State Tigers",
@@ -8246,6 +8256,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_old_60000138.png"
     },
     {
+     "abbr": "oneo",
+     "name": "SUNY-Oneonta Red Dragons",
+     "short": "SUNY-Oneonta Red Dragons",
+     "color": "#c41c35",
+     "logo": "/teams/cbb/oneo",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/SUNY-Oneonta Red Dragons-92fac2101a.jpg",
+     "note": "background keyed out"
+    },
+    {
      "abbr": "opsu",
      "name": "Oklahoma Panhandle State Aggies",
      "short": "Oklahoma Panhandle State Aggies",
@@ -9808,6 +9829,17 @@
      "note": "polymarket: source 300×300, under 400px"
     },
     {
+     "abbr": "ups",
+     "name": "Puget Sound Loggers",
+     "short": "Puget Sound Loggers",
+     "color": "#991616",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
+    },
+    {
      "abbr": "usc",
      "name": "USC Trojans",
      "short": "USC",
@@ -10218,6 +10250,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Welch Flames-cfbeb57a8f.png"
+    },
+    {
+     "abbr": "whit",
+     "name": "Whittier Poets",
+     "short": "Whittier Poets",
+     "color": "#652caa",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
     },
     {
      "abbr": "wichst",
