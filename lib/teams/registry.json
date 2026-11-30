@@ -4851,6 +4851,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_butl_60000064.png"
     },
     {
+     "abbr": "bvu",
+     "name": "Buena Vista Beavers",
+     "short": "Buena Vista Beavers",
+     "color": "#dfaf20",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 384×384, under 400px"
+    },
+    {
      "abbr": "byu",
      "name": "BYU Cougars",
      "short": "BYU",
@@ -4889,6 +4900,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_calpol_60000122.png"
+    },
+    {
+     "abbr": "cam",
+     "name": "Cameron Aggies",
+     "short": "Cameron Aggies",
+     "color": "#e2ad32",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 175×211, under 400px"
     },
     {
      "abbr": "camp",
@@ -7688,6 +7710,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_msvlst_60000308.png"
     },
     {
+     "abbr": "mtal",
+     "name": "Mount Aloysius Mounties",
+     "short": "Mount Aloysius Mounties",
+     "color": "#8f8f8f",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
+    },
+    {
      "abbr": "mtnst",
      "name": "Middle Tennessee Blue Raiders",
      "short": "MTSU",
@@ -9617,6 +9650,16 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_tusc_60001058.png"
+    },
+    {
+     "abbr": "tusk",
+     "name": "Tuskegee Golden Tigers",
+     "short": "Tuskegee Golden Tigers",
+     "color": "#a22020",
+     "logo": "/teams/cbb/tusk",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_tusk_60000665.png"
     },
     {
      "abbr": "tx",
