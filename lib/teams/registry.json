@@ -4800,6 +4800,16 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_brown_60000163.png"
     },
     {
+     "abbr": "bryan",
+     "name": "Bryan College Lions",
+     "short": "Bryan College Lions",
+     "color": "#991616",
+     "logo": "/teams/cbb/bryan",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Bryan College Lions-4e5ba303a5.png"
+    },
+    {
      "abbr": "bryant",
      "name": "Bryant Bulldogs",
      "short": "Bryant",
@@ -5141,7 +5151,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "chim",
@@ -5152,7 +5162,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "chist",
@@ -5320,6 +5330,16 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_col_60000250.png"
+    },
+    {
+     "abbr": "colchr",
+     "name": "Colorado Christian Cougars",
+     "short": "Colorado Christian Cougars",
+     "color": "#e3ca3b",
+     "logo": "/teams/cbb/colchr",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Colorado Christian Cougars-5faf6b278f.png"
     },
     {
      "abbr": "colg",
@@ -5505,7 +5525,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "dalchr",
@@ -5835,7 +5855,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "ersff",
@@ -5939,6 +5959,17 @@
      "source": null,
      "sourceUrl": null,
      "note": "polymarket: source 249×249, under 400px"
+    },
+    {
+     "abbr": "fisf",
+     "name": "Fisher College Falcons",
+     "short": "Fisher College Falcons",
+     "color": "#194e8c",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 290×174, under 400px"
     },
     {
      "abbr": "fisk",
@@ -6952,6 +6983,27 @@
      "espn": "Le Moyne Dolphins"
     },
     {
+     "abbr": "lesley",
+     "name": "Lesley Lynx",
+     "short": "Lesley Lynx",
+     "color": "#96c57c",
+     "logo": "/teams/cbb/lesley",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Lesley Lynx-ba78a90239.jpg",
+     "note": "background keyed out"
+    },
+    {
+     "abbr": "letyj",
+     "name": "Le Tourneau Yellow Jackets",
+     "short": "Le Tourneau Yellow Jackets",
+     "color": "#e8c45c",
+     "logo": "/teams/cbb/letyj",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Le Tourneau Yellow Jackets-69f4d869b0.png"
+    },
+    {
      "abbr": "lewcl",
      "name": "Lewis & Clark River Otters",
      "short": "Lewis & Clark River Otters",
@@ -7441,6 +7493,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_mich_60000095.png"
     },
     {
+     "abbr": "mid",
+     "name": "Mid-Atlantic Christian Mustangs",
+     "short": "Mid-Atlantic Christian Mustangs",
+     "color": "#128173",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
+    },
+    {
      "abbr": "midw",
      "name": "Midway Eagles",
      "short": "Midway Eagles",
@@ -7522,7 +7585,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "mitch",
@@ -7954,7 +8017,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "neast",
@@ -8322,6 +8385,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_old_60000138.png"
     },
     {
+     "abbr": "ollu",
+     "name": "Our Lady of the Lake Saints",
+     "short": "Our Lady of the Lake Saints",
+     "color": "#155693",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 300×300, under 400px"
+    },
+    {
      "abbr": "oneo",
      "name": "SUNY-Oneonta Red Dragons",
      "short": "SUNY-Oneonta Red Dragons",
@@ -8374,6 +8448,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_oregst_60000252.png"
     },
     {
+     "abbr": "owen",
+     "name": "Le Moyne-Owen Magicians",
+     "short": "Le Moyne-Owen Magicians",
+     "color": "#5a339e",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 900×391, under 400px"
+    },
+    {
      "abbr": "pacfc",
      "name": "Pacific Tigers",
      "short": "Pacific",
@@ -8392,7 +8477,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "pain",
@@ -8732,6 +8817,17 @@
      "note": "polymarket: source 225×225, under 400px"
     },
     {
+     "abbr": "regc",
+     "name": "Regis College Pride",
+     "short": "Regis College Pride",
+     "color": "#a02237",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: logo on an opaque background"
+    },
+    {
      "abbr": "regen",
      "name": "Regent Royals",
      "short": "Regent Royals",
@@ -8740,6 +8836,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Regent Royals-4289dc0068.png"
+    },
+    {
+     "abbr": "rein",
+     "name": "Reinhardt Eagles",
+     "short": "Reinhardt Eagles",
+     "color": "#dfac20",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 210×184, under 400px"
     },
     {
      "abbr": "rhode",
@@ -8771,7 +8878,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "rice",
@@ -9156,7 +9263,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "soumis",
@@ -9229,7 +9336,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "stbon",
@@ -9539,6 +9646,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_tentch_60000234.png"
     },
     {
+     "abbr": "texcol",
+     "name": "Texas College Steers",
+     "short": "Texas College Steers",
+     "color": "#613f83",
+     "logo": "/teams/cbb/texcol",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Texas College Steers-055a175fab.jpg",
+     "note": "background keyed out"
+    },
+    {
      "abbr": "tmrt",
      "name": "UT Martin Skyhawks",
      "short": "UT Martin",
@@ -9713,6 +9831,16 @@
      "note": "polymarket: source 225×225, under 400px"
     },
     {
+     "abbr": "txpb",
+     "name": "Texas-Permian Basin Falcons",
+     "short": "Texas-Permian Basin Falcons",
+     "color": "#c9591d",
+     "logo": "/teams/cbb/txpb",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Texas-Permian Basin Falcons-230bff7d40.png"
+    },
+    {
      "abbr": "txs",
      "name": "Texas Southern Tigers",
      "short": "Texas Southern",
@@ -9772,7 +9900,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "uccs",
@@ -10180,7 +10308,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "wag",
@@ -10339,6 +10467,16 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Welch Flames-cfbeb57a8f.png"
     },
     {
+     "abbr": "wes",
+     "name": "Tennessee Wesleyan Bulldogs",
+     "short": "Tennessee Wesleyan Bulldogs",
+     "color": "#1948ae",
+     "logo": "/teams/cbb/wes",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Tennessee Wesleyan Bulldogs-5682435259.png"
+    },
+    {
      "abbr": "whit",
      "name": "Whittier Poets",
      "short": "Whittier Poets",
@@ -10472,6 +10610,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_woff_60000285.png"
     },
     {
+     "abbr": "wou",
+     "name": "Western Oregon Wolves",
+     "short": "Western Oregon Wolves",
+     "color": "#164b99",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "placeholder image shared by 14 teams"
+    },
+    {
      "abbr": "wrcst",
      "name": "Worcester State Lancers",
      "short": "Worcester State Lancers",
@@ -10503,6 +10652,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Winston-Salem State Rams-eeea95eb30.png"
     },
     {
+     "abbr": "wstmmo",
+     "name": "Westminster (MO) Blue Jays",
+     "short": "Westminster (MO) Blue Jays",
+     "color": "#234e7b",
+     "logo": "/teams/cbb/wstmmo",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Westminster (MO) Blue Jays-fcddde0ffa.jpg",
+     "note": "background keyed out"
+    },
+    {
      "abbr": "wvir",
      "name": "West Virginia Mountaineers",
      "short": "West Virginia",
@@ -10521,7 +10681,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 13 teams"
+     "note": "placeholder image shared by 14 teams"
     },
     {
      "abbr": "wyom",
