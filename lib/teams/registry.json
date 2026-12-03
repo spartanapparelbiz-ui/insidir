@@ -4821,8 +4821,8 @@
     },
     {
      "abbr": "bryst",
-     "name": "Bryant & Stratton Bobcats",
-     "short": "Bryant & Stratton Bobcats",
+     "name": "Bryant & Stratton (OH) Bobcats",
+     "short": "Bryant & Stratton (OH) Bobcats",
      "color": "#165b98",
      "logo": null,
      "dark": false,
@@ -6342,8 +6342,8 @@
     },
     {
      "abbr": "hask",
-     "name": "Haskell Jayhawks",
-     "short": "Haskell Jayhawks",
+     "name": "Haskell Indian Nations Fighting Indians",
+     "short": "Haskell Indian Nations Fighting Indians",
      "color": "#1853a5",
      "logo": "/teams/cbb/hask",
      "dark": false,
@@ -6687,6 +6687,17 @@
      "source": null,
      "sourceUrl": null,
      "note": "polymarket: source 225×225, under 400px"
+    },
+    {
+     "abbr": "jdsne",
+     "name": "Judson Eagles",
+     "short": "Judson Eagles",
+     "color": "#2b4997",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 400×387, under 400px"
     },
     {
      "abbr": "jmad",
@@ -9093,6 +9104,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_sea_60000347.png"
     },
     {
+     "abbr": "seapac",
+     "name": "Seattle Pacific Falcons",
+     "short": "Seattle Pacific Falcons",
+     "color": "#a31f4b",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 300×300, under 400px"
+    },
+    {
      "abbr": "selou",
      "name": "Southeastern Louisiana Lions",
      "short": "Southeastern Louisiana Lions",
@@ -9274,6 +9296,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_soumis_60000143.png"
+    },
+    {
+     "abbr": "sout",
+     "name": "Southwest Mustangs",
+     "short": "Southwest Mustangs",
+     "color": "#c91d2b",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
     },
     {
      "abbr": "south",
