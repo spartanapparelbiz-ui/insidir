@@ -5662,6 +5662,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_det_60000153.png"
     },
     {
+     "abbr": "deval",
+     "name": "Delaware Valley Aggies",
+     "short": "Delaware Valley Aggies",
+     "color": "#e6c24c",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 189×190, under 400px"
+    },
+    {
      "abbr": "dild",
      "name": "Dillard Blue Devils",
      "short": "Dillard Blue Devils",
@@ -6511,6 +6522,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_illst_60000204.png"
+    },
+    {
+     "abbr": "imm",
+     "name": "Immaculata Mighty Macs",
+     "short": "Immaculata Mighty Macs",
+     "color": "#165098",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 200×200, under 400px"
     },
     {
      "abbr": "incar",
