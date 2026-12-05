@@ -6085,6 +6085,17 @@
      "note": "polymarket: source 233×216, under 400px"
     },
     {
+     "abbr": "frankp",
+     "name": "Franklin Pierce Ravens",
+     "short": "Franklin Pierce Ravens",
+     "color": "#921c3b",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 320×320, under 400px"
+    },
+    {
      "abbr": "fred",
      "name": "Fredonia State Blue Devils",
      "short": "Fredonia State Blue Devils",
@@ -6846,6 +6857,16 @@
      "source": null,
      "sourceUrl": null,
      "note": "polymarket: source 295×256, under 400px"
+    },
+    {
+     "abbr": "kuyp",
+     "name": "Kuyper Cougars",
+     "short": "Kuyper Cougars",
+     "color": "#8b1d75",
+     "logo": "/teams/cbb/kuyp",
+     "dark": true,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Kuyper Cougars-93b827e806.png"
     },
     {
      "abbr": "kuztwn",
