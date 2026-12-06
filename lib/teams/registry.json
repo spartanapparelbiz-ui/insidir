@@ -4831,6 +4831,17 @@
      "note": "polymarket: source 225×225, under 400px"
     },
     {
+     "abbr": "bthwv",
+     "name": "Bethany (WV) Bison",
+     "short": "Bethany (WV) Bison",
+     "color": "#107051",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 200×200, under 400px"
+    },
+    {
      "abbr": "buck",
      "name": "Bucknell Bison",
      "short": "Bucknell",
@@ -10190,6 +10201,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_utahv_60000348.png"
+    },
+    {
+     "abbr": "utenns",
+     "name": "UT Southern Firehawks",
+     "short": "UT Southern Firehawks",
+     "color": "#e28432",
+     "logo": "/teams/cbb/utenns",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/UT Southern Firehawks-e3f395a4a8.jpg",
+     "note": "background keyed out"
     },
     {
      "abbr": "utep",
