@@ -7777,6 +7777,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_mrcy_60001062.png"
     },
     {
+     "abbr": "msbos",
+     "name": "Massachusetts-Boston Beacons",
+     "short": "Massachusetts-Boston Beacons",
+     "color": "#4179d2",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
+    },
+    {
      "abbr": "msmbk",
      "name": "Mount Saint Mary Blue Knights",
      "short": "Mount Saint Mary Blue Knights",
@@ -8719,6 +8730,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_prov_60000063.png"
+    },
+    {
+     "abbr": "prvd",
+     "name": "Providence (MT) Argos",
+     "short": "Providence (MT) Argos",
+     "color": "#284a93",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 203×249, under 400px"
     },
     {
      "abbr": "psabi",
@@ -10594,6 +10616,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_wichst_60000202.png"
+    },
+    {
+     "abbr": "wilcar",
+     "name": "William Carey Crusaders",
+     "short": "William Carey Crusaders",
+     "color": "#ae192f",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 200×200, under 400px"
     },
     {
      "abbr": "will",
