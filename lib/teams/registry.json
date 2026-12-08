@@ -5477,6 +5477,17 @@
      "note": "polymarket: source 225×225, under 400px"
     },
     {
+     "abbr": "crc",
+     "name": "Crowley's Ridge College Pioneers",
+     "short": "Crowley's Ridge College Pioneers",
+     "color": "#1e6442",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×223, under 400px"
+    },
+    {
      "abbr": "creigh",
      "name": "Creighton Bluejays",
      "short": "Creighton",
@@ -6496,6 +6507,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_hpnt_60000085.png"
     },
     {
+     "abbr": "htillo",
+     "name": "Huston-Tillotson Rams",
+     "short": "Huston-Tillotson Rams",
+     "color": "#832f2a",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
+    },
+    {
      "abbr": "idaho",
      "name": "Idaho Vandals",
      "short": "Idaho",
@@ -6816,6 +6838,17 @@
      "source": null,
      "sourceUrl": null,
      "note": "polymarket: source 216×234, under 400px"
+    },
+    {
+     "abbr": "kean",
+     "name": "Kean Cougars",
+     "short": "Kean Cougars",
+     "color": "#135083",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 184×273, under 400px"
     },
     {
      "abbr": "kenest",
