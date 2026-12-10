@@ -173,11 +173,11 @@
      "name": "Clippers",
      "short": "Clippers",
      "color": "#12173f",
-     "logo": "/teams/nba/lac",
+     "logo": null,
      "dark": false,
-     "source": "espn",
-     "sourceUrl": "https://a.espncdn.com/guid/083a58a6-b849-3501-e67b-059290d12295/logos/primary_logo_on_black_color.png",
-     "espn": "LA Clippers"
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 256×256, under 400px; espn: download failed"
     },
     {
      "abbr": "lal",
