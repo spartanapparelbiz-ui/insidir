@@ -4388,6 +4388,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_applst_60000331.png"
     },
     {
+     "abbr": "aqun",
+     "name": "Aquinas College Saints",
+     "short": "Aquinas College Saints",
+     "color": "#9a1515",
+     "logo": "/teams/cbb/aqun",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Aquinas College Saints-1ae0fdeb7e.jpg",
+     "note": "background keyed out"
+    },
+    {
      "abbr": "arbap",
      "name": "Arlington Baptist Patriots",
      "short": "Arlington Baptist Patriots",
@@ -4624,6 +4635,16 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_belm_60000233.png"
     },
     {
+     "abbr": "bene",
+     "name": "Benedictine Mesa Redhawks",
+     "short": "Benedictine Mesa Redhawks",
+     "color": "#bb1b36",
+     "logo": "/teams/cbb/bene",
+     "dark": true,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Benedictine Mesa Redhawks-e376e6c785.png"
+    },
+    {
      "abbr": "berm",
      "name": "Berea College Mountaineers",
      "short": "Berea College Mountaineers",
@@ -4831,6 +4852,16 @@
      "note": "polymarket: source 225×225, under 400px"
     },
     {
+     "abbr": "bthtn",
+     "name": "Bethel (TN) Wildcats",
+     "short": "Bethel (TN) Wildcats",
+     "color": "#63349c",
+     "logo": "/teams/cbb/bthtn",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Bethel (TN) Wildcats-95b3f5e4b5.png"
+    },
+    {
      "abbr": "bthwv",
      "name": "Bethany (WV) Bison",
      "short": "Bethany (WV) Bison",
@@ -4911,6 +4942,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_cah_60000251.png"
+    },
+    {
+     "abbr": "cair",
+     "name": "Cairn Highlanders",
+     "short": "Cairn Highlanders",
+     "color": "#852947",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 214×174, under 400px"
     },
     {
      "abbr": "calpol",
@@ -5162,7 +5204,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "chim",
@@ -5173,7 +5215,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "chist",
@@ -5363,6 +5405,16 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_colg_60000261.png"
     },
     {
+     "abbr": "coll",
+     "name": "College of Saint Elizabeth Eagles",
+     "short": "College of Saint Elizabeth Eagles",
+     "color": "#1847a5",
+     "logo": "/teams/cbb/coll",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/College of Saint Elizabeth Eagles-ee905c5657.png"
+    },
+    {
      "abbr": "colmb",
      "name": "Columbia Lions",
      "short": "Columbia",
@@ -5547,7 +5599,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "dalchr",
@@ -5715,6 +5767,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Doane Tigers-646f6b7740.png"
     },
     {
+     "abbr": "docp",
+     "name": "Dominican (CA) Penguins",
+     "short": "Dominican () Penguins",
+     "color": "#e2af36",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 320×320, under 400px"
+    },
+    {
      "abbr": "drake",
      "name": "Drake Bulldogs",
      "short": "Drake",
@@ -5828,6 +5891,16 @@
      "note": "polymarket: source 225×225, under 400px"
     },
     {
+     "abbr": "elms",
+     "name": "Elms College Blazers",
+     "short": "Elms College Blazers",
+     "color": "#19674b",
+     "logo": "/teams/cbb/elms",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Elms College Blazers-e1e53c086d.png"
+    },
+    {
      "abbr": "elon",
      "name": "Elon Phoenix",
      "short": "Elon",
@@ -5888,7 +5961,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "ersff",
@@ -6086,6 +6159,16 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_flst_60000029.png"
     },
     {
+     "abbr": "fltech",
+     "name": "Florida Tech Panthers",
+     "short": "Florida Tech Panthers",
+     "color": "#4f4f4f",
+     "logo": "/teams/cbb/fltech",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Florida Tech Panthers-9a68b9e3fb.png"
+    },
+    {
      "abbr": "fordm",
      "name": "Fordham Rams",
      "short": "Fordham",
@@ -6260,6 +6343,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_gcan_60000345.png"
+    },
+    {
+     "abbr": "gcl",
+     "name": "Georgian Court Lions",
+     "short": "Georgian Court Lions",
+     "color": "#1b539d",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
     },
     {
      "abbr": "george",
@@ -6776,6 +6870,16 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_jmad_60000126.png"
     },
     {
+     "abbr": "johns",
+     "name": "Johns Hopkins Blue Jays",
+     "short": "Johns Hopkins Blue Jays",
+     "color": "#61a5e3",
+     "logo": "/teams/cbb/johns",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Johns Hopkins Blue Jays-7ed8b2d7bd.png"
+    },
+    {
      "abbr": "jowal",
      "name": "Johnson & Wales (RI) Wildcats",
      "short": "Johnson & Wales (RI) Wildcats",
@@ -7047,6 +7151,16 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_lbst_60000117.png"
+    },
+    {
+     "abbr": "lchb",
+     "name": "Lynchburg Hornets",
+     "short": "Lynchburg Hornets",
+     "color": "#df2033",
+     "logo": "/teams/cbb/lchb",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Lynchburg Hornets-7482b78f36.png"
     },
     {
      "abbr": "leesmc",
@@ -7351,6 +7465,16 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_manh_60000171.png"
     },
     {
+     "abbr": "manhv",
+     "name": "Manhattanville Valiants",
+     "short": "Manhattanville Valiants",
+     "color": "#98163b",
+     "logo": "/teams/cbb/manhv",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Manhattanville Valiants-0c8a8b5719.png"
+    },
+    {
      "abbr": "mans",
      "name": "Mansfield Mountaineers",
      "short": "Mansfield Mountaineers",
@@ -7422,6 +7546,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_mary_60000092.png"
+    },
+    {
+     "abbr": "maryw",
+     "name": "Marywood Pacers",
+     "short": "Marywood Pacers",
+     "color": "#e59c48",
+     "logo": "/teams/cbb/maryw",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Marywood Pacers-10406a8de2.jpg",
+     "note": "background keyed out"
     },
     {
      "abbr": "maslow",
@@ -7683,7 +7818,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "mitch",
@@ -7719,6 +7854,17 @@
      "note": "polymarket: source 200×200, under 400px"
     },
     {
+     "abbr": "mobile",
+     "name": "Mobile Rams",
+     "short": "Mobile Rams",
+     "color": "#a31f33",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 259×194, under 400px"
+    },
+    {
      "abbr": "moco",
      "name": "Montreat College Cavaliers",
      "short": "Montreat College Cavaliers",
@@ -7727,6 +7873,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Montreat College Cavaliers-c08c687ba3.png"
+    },
+    {
+     "abbr": "moll",
+     "name": "Molloy Lions",
+     "short": "Molloy Lions",
+     "color": "#a41e37",
+     "logo": "/teams/cbb/moll",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Molloy Lions-e729e654dc.jpg",
+     "note": "background keyed out"
     },
     {
      "abbr": "monm",
@@ -7767,6 +7924,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_morgst_60000199.png"
+    },
+    {
+     "abbr": "morri",
+     "name": "Morris College Hornets",
+     "short": "Morris College Hornets",
+     "color": "#dfbf20",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 205×225, under 400px"
     },
     {
      "abbr": "mphs",
@@ -8126,7 +8294,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "neast",
@@ -8300,6 +8468,16 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_nkent_60000154.png"
+    },
+    {
+     "abbr": "nmh",
+     "name": "New Mexico Highlands Cowboys",
+     "short": "New Mexico Highlands Cowboys",
+     "color": "#5b2eb5",
+     "logo": "/teams/cbb/nmh",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_nmh_60000391.png"
     },
     {
      "abbr": "nmx",
@@ -8586,7 +8764,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "pain",
@@ -8659,6 +8837,16 @@
      "source": null,
      "sourceUrl": null,
      "note": "polymarket: source 231×219, under 400px"
+    },
+    {
+     "abbr": "pfeifr",
+     "name": "Pfeiffer Falcons",
+     "short": "Pfeiffer Falcons",
+     "color": "#e4ba3f",
+     "logo": "/teams/cbb/pfeifr",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Pfeiffer Falcons-56124b9d38.png"
     },
     {
      "abbr": "piedmo",
@@ -8998,7 +9186,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "rice",
@@ -9394,7 +9582,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "soumis",
@@ -9432,6 +9620,17 @@
      "name": "Spalding Golden Eagles",
      "short": "Spalding Golden Eagles",
      "color": "#353dac",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
+    },
+    {
+     "abbr": "spbmtd",
+     "name": "Spartanburg Methodist Pioneers",
+     "short": "Spartanburg Methodist Pioneers",
+     "color": "#6479ce",
      "logo": null,
      "dark": false,
      "source": null,
@@ -9478,7 +9677,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "stbon",
@@ -9540,6 +9739,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_stjohn_60000067.png"
+    },
+    {
+     "abbr": "stlb",
+     "name": "St. Thomas (FL) Bobcats",
+     "short": "St. Thomas (FL) Bobcats",
+     "color": "#194c91",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: logo on an opaque background"
     },
     {
      "abbr": "stlou",
@@ -9718,6 +9928,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_syra_60000030.png"
     },
     {
+     "abbr": "tamsa",
+     "name": "Texas A&M-San Antonio Jaguars",
+     "short": "Texas A&M-San Antonio Jaguars",
+     "color": "#999999",
+     "logo": "/teams/cbb/tamsa",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Texas A&M-San Antonio Jaguars-e5294c4484.jpg",
+     "note": "background keyed out"
+    },
+    {
      "abbr": "tamu",
      "name": "Texas A&M-Corpus Christi Islanders",
      "short": "Texas A&M-CC",
@@ -9870,6 +10091,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_troy_60000333.png"
+    },
+    {
+     "abbr": "true",
+     "name": "Truett-McConnell Bears",
+     "short": "Truett-McConnell Bears",
+     "color": "#e3b93b",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 207×172, under 400px"
     },
     {
      "abbr": "trust",
@@ -10042,7 +10274,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "uccs",
@@ -10461,7 +10693,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "wag",
@@ -10754,6 +10986,17 @@
      "note": "polymarket: source 225×225, under 400px"
     },
     {
+     "abbr": "wne",
+     "name": "Western New England Golden Bears",
+     "short": "Western New England Golden Bears",
+     "color": "#164b99",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "placeholder image shared by 15 teams"
+    },
+    {
      "abbr": "wnm",
      "name": "Western New Mexico Mustangs",
      "short": "Western New Mexico Mustangs",
@@ -10782,7 +11025,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "wrcst",
@@ -10827,6 +11070,17 @@
      "note": "background keyed out"
     },
     {
+     "abbr": "wstmut",
+     "name": "Westminster (UT) Griffins",
+     "short": "Westminster (UT) Griffins",
+     "color": "#cfa675",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 216×216, under 400px"
+    },
+    {
      "abbr": "wvir",
      "name": "West Virginia Mountaineers",
      "short": "West Virginia",
@@ -10845,7 +11099,7 @@
      "dark": false,
      "source": null,
      "sourceUrl": null,
-     "note": "placeholder image shared by 14 teams"
+     "note": "placeholder image shared by 15 teams"
     },
     {
      "abbr": "wyom",
