@@ -5591,6 +5591,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_csunr_60000121.png"
     },
     {
+     "abbr": "culv",
+     "name": "Culver-Stockton Wildcats",
+     "short": "Culver-Stockton Wildcats",
+     "color": "#14538a",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 339×262, under 400px"
+    },
+    {
      "abbr": "cumber",
      "name": "Cumberland Phoenix",
      "short": "Cumberland Phoenix",
@@ -7843,6 +7854,17 @@
      "note": "polymarket: source 225×225, under 400px"
     },
     {
+     "abbr": "mnmo",
+     "name": "Minnesota-Morris Cougars",
+     "short": "Minnesota-Morris Cougars",
+     "color": "#d6991f",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
+    },
+    {
      "abbr": "mobapt",
      "name": "Missouri Baptist Spartans",
      "short": "Missouri Baptist Spartans",
@@ -9928,6 +9950,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_syra_60000030.png"
     },
     {
+     "abbr": "tal",
+     "name": "Talladega Tornadoes",
+     "short": "Talladega Tornadoes",
+     "color": "#98163b",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 251×201, under 400px"
+    },
+    {
      "abbr": "tamsa",
      "name": "Texas A&M-San Antonio Jaguars",
      "short": "Texas A&M-San Antonio Jaguars",
@@ -10018,6 +10051,17 @@
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Texas College Steers-055a175fab.jpg",
      "note": "background keyed out"
+    },
+    {
+     "abbr": "thom",
+     "name": "Thomas (GA) Night Hawks",
+     "short": "Thomas (GA) Night Hawks",
+     "color": "#10703b",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: logo on an opaque background"
     },
     {
      "abbr": "tmrt",
