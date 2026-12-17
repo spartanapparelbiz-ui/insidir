@@ -4779,6 +4779,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_bowlgr_60000181.png"
     },
     {
+     "abbr": "bowst",
+     "name": "Bowie St. Bulldogs",
+     "short": "Bowie St. Bulldogs",
+     "color": "#e4c33f",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 266×190, under 400px"
+    },
+    {
      "abbr": "boyc",
      "name": "Boyce Bulldogs",
      "short": "Boyce Bulldogs",
@@ -5453,6 +5464,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Concordia-Chicago Cougars-481be48cd6.png"
+    },
+    {
+     "abbr": "concne",
+     "name": "Concordia (NE) Bulldogs",
+     "short": "Concordia (NE) Bulldogs",
+     "color": "#144d8a",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 900×394, under 400px"
     },
     {
      "abbr": "coppst",
@@ -7246,6 +7268,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_librty_60000084.png"
+    },
+    {
+     "abbr": "life",
+     "name": "Life Pacific Warriors",
+     "short": "Life Pacific Warriors",
+     "color": "#e6c24c",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 225×225, under 400px"
     },
     {
      "abbr": "lipsc",
@@ -9074,6 +9107,17 @@
      "note": "placeholder image shared by 7 teams"
     },
     {
+     "abbr": "pug",
+     "name": "Park-Gilbert Buccaneers",
+     "short": "Park-Gilbert Buccaneers",
+     "color": "#c38728",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 200×200, under 400px"
+    },
+    {
      "abbr": "pur",
      "name": "Purdue Boilermakers",
      "short": "Purdue",
@@ -9341,6 +9385,17 @@
      "dark": false,
      "source": "polymarket",
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_sanclr_60000341.png"
+    },
+    {
+     "abbr": "sarl",
+     "name": "Sarah Lawrence Gryphons",
+     "short": "Sarah Lawrence Gryphons",
+     "color": "#107066",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 261×193, under 400px"
     },
     {
      "abbr": "sc",
