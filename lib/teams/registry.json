@@ -4500,6 +4500,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_arzst_60000255.png"
     },
     {
+     "abbr": "ash",
+     "name": "Asbury Eagles",
+     "short": "Asbury Eagles",
+     "color": "#663596",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 840×327, under 400px"
+    },
+    {
      "abbr": "aub",
      "name": "Auburn Montgomery Warhawks",
      "short": "Auburn Montgomery Warhawks",
@@ -5613,6 +5624,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/team_logos/football/cbb/_csunr_60000121.png"
     },
     {
+     "abbr": "csup",
+     "name": "Colorado State-Pueblo ThunderWolves",
+     "short": "Colorado State-Pueblo ThunderWolves",
+     "color": "#144e8c",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: logo on an opaque background"
+    },
+    {
      "abbr": "culv",
      "name": "Culver-Stockton Wildcats",
      "short": "Culver-Stockton Wildcats",
@@ -5633,6 +5655,17 @@
      "source": null,
      "sourceUrl": null,
      "note": "placeholder image shared by 15 teams"
+    },
+    {
+     "abbr": "daku",
+     "name": "Dakota Wesleyan Tigers",
+     "short": "Dakota Wesleyan Tigers",
+     "color": "#26598c",
+     "logo": "/teams/cbb/daku",
+     "dark": false,
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Dakota Wesleyan Tigers-0d6b8dfd89.jpg",
+     "note": "background keyed out"
     },
     {
      "abbr": "dalchr",
@@ -9715,6 +9748,17 @@
      "note": "polymarket: source 225×225, under 400px"
     },
     {
+     "abbr": "spc",
+     "name": "Spurgeon College Knights",
+     "short": "Spurgeon College Knights",
+     "color": "#b98f2d",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 288×254, under 400px"
+    },
+    {
      "abbr": "sphil",
      "name": "Spring Hill Badgers",
      "short": "Spring Hill Badgers",
@@ -10515,6 +10559,17 @@
      "source": null,
      "sourceUrl": null,
      "note": "polymarket: source 300×300, under 400px"
+    },
+    {
+     "abbr": "uozc",
+     "name": "Ozark Christian Ambassadors",
+     "short": "Ozark Christian Ambassadors",
+     "color": "#33469c",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 210×240, under 400px"
     },
     {
      "abbr": "ups",
