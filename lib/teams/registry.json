@@ -8721,6 +8721,17 @@
      "sourceUrl": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Oakwood Ambassadors-ba751bd316.png"
     },
     {
+     "abbr": "ohchr",
+     "name": "Ohio Christian Trailblazers",
+     "short": "Ohio Christian Trailblazers",
+     "color": "#144f8a",
+     "logo": null,
+     "dark": false,
+     "source": null,
+     "sourceUrl": null,
+     "note": "polymarket: source 600×361, under 400px"
+    },
+    {
      "abbr": "ohio",
      "name": "Ohio Bobcats",
      "short": "Ohio",
